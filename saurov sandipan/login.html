@@ -1,0 +1,35 @@
+<html>
+<body>
+<h1>Login Page</h1>
+ID:<input type="text" placeholder="user id" id="user">
+</input>
+<br><br>
+PWD:<input type="password" placeholder="password" id="pwd">
+</input><br><br>
+<button type="button" Onclick="login()">
+login</button>
+<script>
+	function login()
+	{
+	 let u=document.getElementById("user").value;
+	 let p=document.getElementById("pwd").value;
+	 if(u==""||p=="")
+	 alert("please fill");
+	 else if(u=="admin"&&p=="123")
+	 window.location.href="welcome.html";
+	 else
+	 alert("wrong id password");
+       
+	}
+</script>	
+
+
+
+
+
+
+</body>
+
+
+
+</html>
